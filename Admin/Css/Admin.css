@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #e7e7e7;
+    user-select: none;
+    font-family: "Lato", sans-serif;
+
+}
+
+nav {
+    background-color: rgb(255, 255, 255);
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.1);
+}
+
+nav ul {
+    width: 100%;
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    text-align: center;
+}
+
+nav li {
+    height: 70px;
+}
+
+nav a {
+    height: 100%;
+    padding: 0 20px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    gap: 10px;
+}
+
+nav a:hover {
+    color: #1900ff;
+}
+
+.material-symbols-outlined {
+    font-size: 20px;
+}
+
+#Logoo {
+    display: flex;
+    align-items: center;
+    margin-right: auto;
+    padding: 0 30px;
+    object-fit: contain;
+}
+
+#Logoo img {
+    height: 100%;
+    width: 80%;
+    object-fit: contain;
+}
+
+#marca{
+    background-color: #ffc600;
+    border-radius: 10px;
+}
+
+.contenido {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 80px);
+    background-color: #f4f6f9;
+}
+
+.bienvenida {
+    background-color: #ffffff;
+    padding: 70px 90px; 
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    border-top: 6px solid #f4c430; 
+    max-width: 700px;
+    width: 90%;
+}
+
+.bienvenida h1 {
+    margin: 0;
+    font-size: 42px; 
+    color: #1e3a8a; 
+    font-weight: 700;
+}
+
+.subtitulo {
+    margin: 18px 0 30px;
+    font-size: 20px; 
+    color: #374151; 
+}
+
+.fecha-hora {
+    font-size: 18px;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+
+.bienvenida::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: #f4c430; 
+    margin: 30px auto 0;
+    border-radius: 2px;
+}
+
+

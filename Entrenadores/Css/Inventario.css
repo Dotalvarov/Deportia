@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #e7e7e7;
+    user-select: none;
+    font-family: "Lato", sans-serif;
+
+}
+
+nav {
+    background-color: rgb(255, 255, 255);
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.1);
+}
+
+nav ul {
+    width: 100%;
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    text-align: center;
+}
+
+nav li {
+    height: 70px;
+}
+
+nav a {
+    height: 100%;
+    padding: 0 20px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    gap: 10px;
+}
+
+nav a:hover {
+    color: #038cce;
+}
+
+.material-symbols-outlined {
+    font-size: 20px;
+}
+
+#Logoo {
+    display: flex;
+    align-items: center;
+    margin-right: auto;
+    padding: 0 30px;
+    object-fit: contain;
+}
+
+#Logoo img {
+    height: 100%;
+    width: 80%;
+    object-fit: contain;
+}
+
+#marca{
+    background-color: #ffc600;
+    border-radius: 10px;
+}

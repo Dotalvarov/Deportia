@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es" translate="no">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google" content="notranslate">
+    <link rel="stylesheet" href="Css/Admin.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400" />
+    <script src="JavaScript/Navbar.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <title>Panel Administrador</title>
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li id="Logoo"><img src="Imagenes/Menú/logo.png" alt="Logo del Gimnasio"></li>
+            <li><a id="marca" href="Menú.html"><span class="material-symbols-outlined">fitness_center</span>Menú</a></li>
+            <li><a href="GestionUsuarios.php"><span class="material-symbols-outlined">manage_accounts</span>Gestión de Usuarios</a></li>
+   <li>
+            <a href="logout.php" style="color: #dc3545;">
+                <span class="material-symbols-outlined">logout</span>
+                Cerrar Sesión</a>
+        </li>
+        </ul>
+         </nav>
+
+   <main class="contenido">
+    <div class="bienvenida">
+        <h1>Bienvenido</h1>
+        <p class="subtitulo">DEPORTIA - Gestión de usuarios</p>
+        <p class="fecha-hora" id="fechaHora"></p>
+    </div>
+</main>
+
+<script src="JavaScript/bienvenida.js"></script>
+
+</body>
+</html>

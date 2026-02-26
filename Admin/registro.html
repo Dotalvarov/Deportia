@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - Deportia</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <!-- SweetAlert2 CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+    <style>
+        /* Estilos existentes... mantener igual */
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+        }
+        body { 
+            font-family: "Lato", sans-serif;
+            background-color: #e7e7e7; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            min-height: 100vh; 
+            padding: 20px; 
+        }
+        .register-container { 
+            background-color: #ffffff; 
+            padding: 50px 60px;
+            border-radius: 18px; 
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+            border-top: 6px solid #f4c430;
+            width: 100%; 
+            max-width: 500px; 
+        }
+        .logo { 
+            text-align: center; 
+            margin-bottom: 30px; 
+        }
+        .logo img { 
+            max-height: 80px;
+            width: auto; 
+        }
+        h2 { 
+            text-align: center; 
+            color: #1e3a8a; 
+            font-size: 32px;
+            margin-bottom: 25px;
+            font-weight: 700;
+        }
+        .form-group { 
+            margin-bottom: 20px; 
+        }
+        .form-group label { 
+            display: block; 
+            margin-bottom: 6px; 
+            color: #374151; 
+            font-weight: 500; 
+            font-size: 15px;
+        }
+        .form-group input { 
+            width: 100%; 
+            padding: 14px; 
+            border: 1px solid #ddd; 
+            border-radius: 8px; 
+            font-size: 16px; 
+            font-family: "Lato", sans-serif;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+        .form-group input:focus {
+            outline: none;
+            border-color: #f4c430;
+            box-shadow: 0 0 0 3px rgba(244, 196, 48, 0.2);
+        }
+        .btn-register { 
+            width: 100%; 
+            background-color: #f4c430; 
+            color: #1e3a8a; 
+            border: none; 
+            padding: 14px; 
+            border-radius: 8px; 
+            font-size: 16px; 
+            font-weight: 700; 
+            cursor: pointer; 
+            transition: background-color 0.3s, transform 0.2s;
+            font-family: "Lato", sans-serif;
+            margin-top: 10px;
+        }
+        .btn-register:hover {
+            background-color: #e6b625;
+            transform: translateY(-2px);
+        }
+        .btn-register:active {
+            transform: translateY(0);
+        }
+        .links { 
+            text-align: center; 
+            margin-top: 25px; 
+            color: #6b7280;
+            font-size: 15px;
+        }
+        .links a { 
+            color: #1e3a8a; 
+            text-decoration: none; 
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        .links a:hover {
+            color: #f4c430;
+            text-decoration: underline;
+        }
+        .separator {
+            display: block;
+            width: 60px;
+            height: 3px;
+            background-color: #f4c430;
+            margin: 0 auto 25px;
+            border-radius: 2px;
+        }
+        .password-note {
+            color: #6b7280;
+            font-size: 13px;
+            margin-top: 4px;
+        }
+        small {
+            color: #6b7280;
+            font-size: 13px;
+        }
+        /* SweetAlert personalización */
+        .swal2-popup {
+            font-family: "Lato", sans-serif !important;
+            border-radius: 12px !important;
+        }
+        .swal2-confirm {
+            background-color: #f4c430 !important;
+            color: #1e3a8a !important;
+            font-weight: 700 !important;
+            border: none !important;
+        }
+    </style>
+</head>
+<body>
+    <div class="register-container">
+        <div class="logo">
+            <img src="Imagenes/Menú/logo.png" alt="Deportia Logo">
+        </div>
+        
+        <h2>Registro de Administrador</h2>
+        <div class="separator"></div>
+        
+        <form id="registerForm" action="registro.php" method="POST">
+            <div class="form-group">
+                <label>Nombre Completo:</label>
+                <input type="text" name="nombre" required placeholder="Ingresa tu nombre completo">
+            </div>
+            
+            <div class="form-group">
+                <label>Nombre de Usuario:</label>
+                <input type="text" name="usuario" required placeholder="Crea un nombre de usuario">
+            </div>
+            
+            <div class="form-group">
+                <label>Correo Electrónico:</label>
+                <input type="email" name="correo" required placeholder="usuario@ejemplo.com">
+            </div>
+            
+            <div class="form-group">
+                <label>Contraseña:</label>
+                <input type="password" name="contraseña" id="password" required placeholder="Mínimo 8 caracteres">
+                <div class="password-note">La contraseña debe tener al menos 8 caracteres</div>
+            </div>
+            
+            <div class="form-group">
+                <label>Confirmar Contraseña:</label>
+                <input type="password" name="confirmar_contraseña" id="confirm_password" required placeholder="Repite tu contraseña">
+            </div>
+            
+            <div class="form-group">
+                <label>Código de Seguridad:</label>
+                <input type="password" name="codigo_seguridad" required placeholder="Ingresa el código de seguridad">
+                <small>Debes tener un código especial para registrarte</small>
+            </div>
+            
+            <button type="submit" class="btn-register">Registrarse</button>
+        </form>
+        
+        <div class="links">
+            <p><a href="login.html">¿Ya tienes cuenta? Inicia Sesión</a></p>
+        </div>
+    </div>
+
+    <!-- SweetAlert2 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.js"></script>
+    
+    <script>
+        // Validación del formulario de registro
+        document.getElementById('registerForm').addEventListener('submit', function(e) {
+            const password = document.getElementById('password').value;
+            const confirmPassword = document.getElementById('confirm_password').value;
+            
+            // Validar longitud de contraseña
+            if (password.length < 8) {
+                e.preventDefault();
+                Swal.fire({
+                    icon: 'warning',
+                    title: 'Contraseña muy corta',
+                    text: 'La contraseña debe tener al menos 8 caracteres',
+                    confirmButtonText: 'Entendido',
+                    background: '#ffffff',
+                    color: '#1e3a8a'
+                });
+                return;
+            }
+            
+            // Validar que las contraseñas coincidan
+            if (password !== confirmPassword) {
+                e.preventDefault();
+                Swal.fire({
+                    icon: 'error',
+                    title: 'Contraseñas no coinciden',
+                    text: 'Las contraseñas ingresadas no son iguales',
+                    confirmButtonText: 'Corregir',
+                    background: '#ffffff',
+                    color: '#1e3a8a'
+                });
+                return;
+            }
+            
+            // Validación de campos vacíos
+            const inputs = this.querySelectorAll('input[required]');
+            for (let input of inputs) {
+                if (!input.value.trim()) {
+                    e.preventDefault();
+                    Swal.fire({
+                        icon: 'warning',
+                        title: 'Campos incompletos',
+                        text: 'Por favor, completa todos los campos',
+                        confirmButtonText: 'Entendido',
+                        background: '#ffffff',
+                        color: '#1e3a8a'
+                    });
+                    return;
+                }
+            }
+        });
+    </script>
+</body>
+</html>
