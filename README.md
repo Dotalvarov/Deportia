@@ -17,7 +17,6 @@ Deportia es un sistema web diseñado para gestionar los datos y finanzas de un c
 - **Frontend:** HTML, CSS  
 - **Backend:** PHP  
 - **Base de datos:** MySQL 
-- **Control de versiones:** Git & GitHub
 
 ## Instalación
 
@@ -51,3 +50,10 @@ Proyecto en desarrollo. Próximamente se agregarán funcionalidades como:
 
 - **Frontend:** Daniel Otálvaro Valencia  
 - **Backend:** Santiago Otálvaro Valencia
+
+---
+
+## Estado del proyecto
+
+Finalizado.
+
