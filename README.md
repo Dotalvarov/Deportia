@@ -34,17 +34,7 @@ git clone https://github.com/Dotalvarov/Deportia.git
 
 El objetivo principal de Deportia es digitalizar y organizar la gestión administrativa y deportiva de un centro de alto rendimiento, ofreciendo control seguro sobre usuarios, personal y finanzas.
 
----
-
-## Estado del proyecto
-
-Proyecto en desarrollo. Próximamente se agregarán funcionalidades como:
-
-- Panel administrativo más completo.
-- Gestión dinámica de pagos y usuarios.
-- Optimización de base de datos y funcionalidades del backend.
-
----
+---
 
 ## Autor
 
